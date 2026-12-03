@@ -14,7 +14,7 @@ generated client, returning an ``AuthenticationResponse``. The session keeps cre
 ``AuthenticationStorage``; ``InMemoryAuthenticationStorage`` keeps them for the life of the
 process, and a Keychain-backed storage keeps them across restarts.
 
-## Example
+### Example
 
 ```swift
 import OpenAPITokenAuthentication
